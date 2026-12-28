@@ -1,82 +1,672 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dra. Janaína Nascimento | Dentista na Vila Maracanã</title>
-  <meta name="description" content="Dentista na Vila Maracanã, São Paulo. Clareamento, implantes, facetas, atendimento infantil e mais. Segunda a sábado.">
-  <meta name="theme-color" content="#ffbcc4">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ffbcc4'/%3E%3Cpath d='M7 8c0-5 7-5 9-1 2-4 9-4 9 1 0 6-4 5-5 15-1 6-4 5-4-1-1-6-2-6-3 0 0 6-3 7-4 1C8 13 4 14 7 8z' fill='%234a0a1e'/%3E%3C/svg%3E">
-  <style>
-    :root{--pink:#ffbcc4;--red:#c92c49;--wine:#4a0a1e;--yellow:#ffd23f;--cream:#fff8f8}
-    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,sans-serif;color:var(--wine);background:#fff;line-height:1.5}
-    a{text-decoration:none;color:inherit} button,input,select{font:inherit} h1,h2,h3{line-height:1.05;margin:0} h1{font-size:clamp(42px,7vw,82px)} h2{font-size:clamp(32px,5vw,52px)}
-    .wrap{width:min(1120px,calc(100% - 40px));margin:auto}.button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 22px;border:0;border-radius:999px;background:var(--wine);color:#fff;font-weight:700;cursor:pointer}
-    .button.light{background:#fff;color:var(--wine)} header{position:sticky;top:0;z-index:20;background:var(--pink)}
-    nav{display:flex;align-items:center;height:72px;gap:22px}.brand{font-weight:800;font-size:19px;margin-right:auto}.links{display:flex;gap:22px}.links a{font-weight:700}
-    .hero{background:var(--pink);overflow:hidden}.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;min-height:520px;gap:50px}
-    .hero p{font-size:21px;max-width:580px}.actions{display:flex;gap:12px;margin-top:22px}.tooth-card{background:var(--wine);border-radius:46% 46% 30% 30%;min-height:420px;display:grid;place-items:center;padding:38px;text-align:center;color:#fff}
-    .tooth-card .tooth{font-size:120px}.tooth-card h3{font-size:30px}.tooth-card p{font-size:17px}
-    .ticker{background:var(--yellow);padding:14px 0;overflow:hidden}.ticker div{white-space:nowrap;font-weight:800;font-size:22px;text-align:center}
-    section{padding:86px 0}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
-    .card{border-radius:28px;padding:28px;background:var(--card,#fff0f2);min-height:220px}.card h3{font-size:25px}.card p{min-height:72px}.card a{font-weight:800}
-    .hours{background:var(--wine);color:#fff}.hours-head{display:flex;justify-content:space-between;align-items:end;gap:20px}.open-now{color:var(--yellow);font-weight:800}
-    .week{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:36px}.day{background:#ffffff12;border-radius:18px;padding:18px 12px;text-align:center}.day strong{display:block}.day.today{background:var(--yellow);color:var(--wine)}
-    .booking{background:var(--pink)}.booking-grid{display:grid;grid-template-columns:1fr .85fr;gap:48px}.form{display:grid;gap:18px;margin-top:28px}.field{display:grid;gap:7px}.field label{font-weight:800}
-    input,select{width:100%;height:54px;border:0;border-radius:14px;padding:10px 14px;background:#fff}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{position:relative}.chip input{position:absolute;opacity:0}.chip span{display:block;padding:10px 14px;border-radius:12px;background:#fff;cursor:pointer}.chip input:checked+span{background:var(--wine);color:#fff}
-    .preview{position:sticky;top:94px}.message{background:#fff;border-radius:22px;padding:24px;white-space:pre-line;min-height:150px;margin:14px 0}.preview .button{width:100%}
-    .location{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}address{font-style:normal;font-size:19px;margin:20px 0}.map{height:390px;border-radius:28px;overflow:hidden}.map iframe{width:100%;height:100%;border:0}
-    footer{background:var(--wine);color:#fff;padding:42px 0}.footer-grid{display:flex;justify-content:space-between;gap:30px}.footer-grid a{color:var(--pink)}
-    .mobile-bar{display:none}.toast{position:fixed;z-index:40;left:50%;bottom:20px;transform:translateX(-50%);background:var(--yellow);color:var(--wine);padding:12px 20px;border-radius:999px;font-weight:800}
-    @media(max-width:800px){.links{display:none}.hero .wrap,.booking-grid,.location{grid-template-columns:1fr}.hero .wrap{padding:38px 0}.tooth-card{min-height:300px}.services{grid-template-columns:1fr}.week{grid-template-columns:repeat(2,1fr)}.preview{position:static}.footer-grid{flex-direction:column}.mobile-bar{display:grid;grid-template-columns:1fr 1.5fr;gap:8px;position:fixed;z-index:30;bottom:0;left:0;right:0;padding:10px 16px;background:#fff}.mobile-bar .button{min-height:48px}.button.secondary{box-shadow:inset 0 0 0 2px var(--wine);color:var(--wine);background:#fff}body{padding-bottom:68px}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dra. Janaína Nascimento | Dentista na Vila Maracanã, São Paulo</title>
+<meta name="description" content="Dentista na Estrada de Itapecerica, 2413, sala 02, Vila Maracanã, São Paulo. Clareamento, implantes, facetas, siso, atendimento infantil e mais. Segunda a sábado. (11) 98331-5414.">
+<meta name="theme-color" content="#ffbcc4">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Dra. Janaína Nascimento, dentista na Vila Maracanã">
+<meta property="og:description" content="Nota 5,0 no Google. Atendimento de segunda a sábado na Estrada de Itapecerica, 2413.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ffbcc4'/%3E%3Cpath d='M4 11q12 6 24 0c0 10-6 15-12 15S4 21 4 11z' fill='%234a0a1e'/%3E%3Cpath d='M7 13q9 4 18 0l-1 5q-8 3-16 0z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@600;700;800&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dentist","name":"Dra. Janaína Nascimento","telephone":"+55 11 98331-5414",
+"address":{"@type":"PostalAddress","streetAddress":"Estr. de Itapecerica, 2413 - sala 02 - Vila Maracanã","addressLocality":"São Paulo","addressRegion":"SP","postalCode":"05835-005","addressCountry":"BR"},
+"hasMap":"https://maps.google.com/?cid=15410071613460347671",
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"15:00"}]}
+</script>
+<style>
+:root{color-scheme:light;--rosa:#ffbcc4;--lingua:#ff8794;--gengiva:#e23f5b;--vinho:#4a0a1e;--sol:#ffd23f;--branco:#fff;--suave:#7a3a4c;
+--titulo:Gabarito,"Trebuchet MS",sans-serif;--ease:cubic-bezier(.2,.9,.25,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:69px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--branco);color:var(--vinho);font:17px/1.55 Figtree,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,fieldset{margin:0;padding:0}
+ul{list-style:none}
+fieldset{border:0}
+h1,h2,h3{font-family:var(--titulo);line-height:1.05;text-wrap:balance;letter-spacing:-.015em}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:700}
+a{color:inherit;text-underline-offset:4px}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--vinho);outline-offset:3px}
+.faixa{padding:clamp(56px,8vw,112px) max(5vw,20px)}
+.dentro{max-width:1240px;margin-inline:auto}
+.pular{position:absolute;left:-999px;top:8px;background:var(--branco);padding:12px 18px;border-radius:12px;z-index:30}
+.pular:focus{left:12px}
+svg.i{width:1.3em;height:1.3em;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 24px;border:0;border-radius:999px;background:var(--vinho);color:var(--branco);font-weight:600;text-decoration:none;cursor:pointer;transition:transform .2s var(--ease),background .2s}
+.bt:hover{background:#6d1530;transform:translateY(-2px)}
+.bt:active{transform:none}
+.bt.claro{background:var(--branco);color:var(--vinho)}
+.bt.claro:hover{background:#fff0f2}
+.bt.linha{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.bt.linha:hover{background:#4a0a1e14}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:var(--rosa)}
+header .dentro{display:flex;align-items:center;gap:28px;padding:12px max(5vw,20px);max-width:calc(1240px + 10vw)}
+.marca{display:flex;align-items:center;gap:12px;font:700 19px/1.1 var(--titulo);text-decoration:none;margin-right:auto}
+.marca svg{width:40px;height:30px;flex:none}
+nav{display:flex;gap:26px}
+nav a{text-decoration:none;font-weight:500;padding:10px 0}
+nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
+header .bt{min-height:46px;padding:8px 20px;white-space:nowrap}
+
+/* abertura */
+.abre{background:var(--rosa);overflow:clip}
+.abre .texto{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px clamp(32px,6vw,96px);align-items:end;padding:clamp(20px,3vw,44px) max(5vw,20px) clamp(4px,1vw,12px);max-width:calc(1240px + 10vw)}
+h1{font-size:clamp(44px,6.4vw,88px);font-weight:800;line-height:.95;letter-spacing:-.03em}
+.abre .texto p{font-size:clamp(18px,1.5vw,21px);max-width:34em}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+
+.boca{position:relative;width:100%;max-width:1560px;height:clamp(440px,38vw,560px);margin:0 auto;transform-origin:50% 8%;animation:abrir .8s var(--ease) both}
+@keyframes abrir{from{transform:scaleY(.32)}}
+.boca>svg{position:absolute;inset:0;width:100%;height:100%}
+.dente{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:4px 6px;border:0;cursor:pointer;
+background:linear-gradient(180deg,#ffe6e4 0,#fff 26%);box-shadow:inset -7px -7px 0 #f3dfe3;border-radius:22% 22% 44% 44%/12% 12% 34% 34%;font:600 clamp(14px,1.15vw,17px)/1.12 var(--titulo);
+transform:translate(-50%,var(--y,0px)) rotate(var(--r));transform-origin:50% 0;transition:transform .3s cubic-bezier(.3,1.7,.5,1),background .2s;animation:brotar .7s cubic-bezier(.3,1.6,.5,1) calc(.25s + var(--i)*70ms) backwards}
+@keyframes brotar{from{transform:translate(-50%,-10px) rotate(var(--r)) scaleY(0)}}
+.dente svg{width:clamp(22px,2.2vw,32px);height:clamp(22px,2.2vw,32px);transition:transform .35s cubic-bezier(.3,1.9,.5,1)}
+.dente:hover svg{transform:scale(1.25) rotate(-8deg)}
+.dente[aria-pressed=true]{background:var(--sol);box-shadow:inset -7px -7px 0 #f0b91f;transform:translate(-50%,calc(var(--y,0px) + 12px)) rotate(var(--r))}
+.dente:focus-visible{outline-color:var(--sol);outline-offset:2px;z-index:2}
+.boca ellipse,.boca #labio{transition:transform .25s ease-out}
+.boca ellipse{transform:translate(calc(var(--l,0)*2.5px),calc(var(--l2,0)*2px))}
+h1 .p{display:inline-block;white-space:nowrap}
+h1 .l{display:inline-block;transition:transform .45s cubic-bezier(.3,2.2,.5,1);animation:pular .6s cubic-bezier(.3,1.7,.5,1) calc(var(--i)*28ms) backwards}
+h1 .l:hover{transform:translateY(-.14em) rotate(-6deg);transition-duration:.08s}
+@keyframes pular{from{transform:translateY(.7em) scaleY(.4);opacity:0}}
+.estrela{position:fixed;z-index:50;pointer-events:none;width:22px;height:22px;margin:-11px;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%)}
+
+/* faixa que corre com a rolagem */
+.corre{background:var(--sol);overflow:clip;padding:16px 0;white-space:nowrap}
+.corre div{display:inline-flex;gap:36px;align-items:center;font:700 clamp(26px,3.4vw,46px)/1.15 var(--titulo);will-change:transform}
+.corre i{width:.62em;height:.72em;background:#fff;border-radius:22% 22% 44% 44%/14% 14% 40% 40%;box-shadow:inset -4px -4px 0 #ffe69a;flex:none}
+
+/* curvas elásticas entre seções */
+.temcurva{position:relative;padding-top:calc(clamp(56px,8vw,112px) + 50px)}
+.curva{position:absolute;left:0;top:-1px;width:100%;height:90px;overflow:visible;pointer-events:none}
+
+/* jogo da escova */
+.escova{background:#c92c49;color:#fff;padding-bottom:0;padding-inline:0}
+.escova :focus-visible{outline-color:var(--sol)}
+.escova .dentro{padding:0 max(5vw,20px);max-width:calc(1240px + 10vw);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:22px 60px;align-items:end}
+.escova p{font-size:19px;margin-top:14px;max-width:38em}
+.placar{display:flex;align-items:center;gap:18px}
+.placar b{font:800 clamp(48px,5vw,72px)/1 var(--titulo);color:var(--sol);min-width:2.3em;font-variant-numeric:tabular-nums}
+.placar span{flex:1;height:18px;border-radius:9px;background:var(--vinho);overflow:hidden}
+.placar i{display:block;height:100%;width:100%;border-radius:9px;background:var(--sol);transform:translateX(-100%);transition:transform .2s}
+.escova .acoes{margin-top:14px}
+.banho{position:relative;height:clamp(320px,36vw,500px);margin-top:clamp(24px,3vw,44px);background:var(--vinho);overflow:hidden;touch-action:pan-y;cursor:none;user-select:none}
+.banho canvas{position:absolute;inset:0;width:100%;height:100%}
+#sujo{transition:opacity .5s}
+.bicho{position:absolute;width:clamp(40px,4.6vw,66px);margin:-30px;transition:transform .5s,opacity .5s}
+.bicho svg{display:block;width:100%;animation:bicho 1.1s ease-in-out infinite alternate;transform-origin:50% 100%}
+.bicho.foi{transform:translateY(160px) rotate(200deg) scale(.3);opacity:0}
+@keyframes bicho{from{transform:scale(1.06,.92)}to{transform:scale(.95,1.07)}}
+#cabo{position:absolute;left:0;top:0;width:360px;height:220px;overflow:visible;pointer-events:none;will-change:transform}
+.parada #cabo g{animation:esfrega .5s ease-in-out infinite alternate}
+@keyframes esfrega{from{transform:translateX(-16px)}to{transform:translateX(16px)}}
+.fala{position:absolute;left:50%;bottom:5%;width:min(80%,540px);transform:translateX(-50%);text-align:center}
+.fala h2{font-size:clamp(26px,3vw,42px)}
+.fala p{margin:8px auto 16px;max-width:30em;line-height:1.4}
+.abre .pe{height:clamp(28px,4vw,56px)}
+
+/* servicos */
+#lista{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px;margin-top:clamp(28px,3.5vw,48px)}
+.cartao{position:relative;grid-column:span 3;display:flex;flex-direction:column;overflow:hidden;border-radius:32px;padding:0 24px 20px;background:var(--f);color:var(--c,var(--vinho));transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .35s var(--ease)}
+.cartao:nth-child(-n+3){grid-column:span 4}
+.cartao>svg{display:block;width:calc(100% + 48px);margin:0 -24px 18px}
+.cartao h3{font-size:clamp(23px,1.9vw,28px)}
+.cartao p{margin:10px 0 8px;flex:1}
+.cartao a{font-weight:600;padding:10px 0;align-self:start}
+.cartao a::after{content:"";position:absolute;inset:0;border-radius:32px}
+.cartao a:focus-visible{outline:0}
+.cartao a:focus-visible::after{outline:4px solid var(--vinho);outline-offset:-8px}
+.cartao [class^=a-]{transform-box:fill-box;transform-origin:50% 50%}
+.toca .a-cor{animation:a-cor 2.2s both}@keyframes a-cor{0%,25%{fill:#f3c95b}80%{fill:#fff}}
+.toca .a-pop{animation:a-pop 1s cubic-bezier(.3,1.9,.5,1) var(--d,0s) backwards}@keyframes a-pop{from{transform:scale(0) rotate(-90deg)}}
+.toca .a-capa{animation:a-capa 1.6s var(--ease) both}@keyframes a-capa{0%,15%{transform:translate(-62px,-6px) rotate(-14deg)}}
+.toca .a-desce{animation:a-desce 1.1s cubic-bezier(.4,1.35,.6,1) var(--d,0s) backwards}@keyframes a-desce{from{transform:translateY(-130px)}}
+.toca .a-rosca{animation:a-rosca .3s linear 5}@keyframes a-rosca{to{transform:translateY(-9px)}}
+.toca .a-pulo{animation:a-pulo .7s ease-in-out 4}@keyframes a-pulo{0%,100%{transform:scale(1.08,.9)}45%{transform:translateY(-24px) scale(.95,1.06)}}
+.toca .a-sai{animation:a-sai 2s both}@keyframes a-sai{0%{transform:translate(0,58px)}15%,35%{transform:translate(0,54px) rotate(-7deg)}25%,45%{transform:translate(0,50px) rotate(7deg)}75%{transform:translate(0,-8px) rotate(0)}}
+.toca .a-embolo{animation:a-embolo 1.8s ease-in-out both}@keyframes a-embolo{0%,20%{transform:translateY(-24px)}}
+.toca .a-gota{animation:a-gota 1.1s ease-in .9s 2 backwards}@keyframes a-gota{from{transform:translateY(-16px) scale(.1)}}
+
+/* avaliacoes */
+.notas{background:var(--sol)}
+.notas .dentro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(32px,7vw,110px);align-items:center}
+.arcada{position:relative;max-width:500px;width:100%;margin-inline:auto}
+.arcada svg{display:block;width:100%}
+.arcada b{position:absolute;left:0;right:0;top:44%;text-align:center;font:800 clamp(84px,11vw,150px)/.9 var(--titulo);letter-spacing:-.05em}
+.arcada span{position:absolute;left:0;right:0;bottom:3%;text-align:center;font-weight:600}
+.notas p{font-size:19px;margin:18px 0 26px;max-width:36ch}
+#arco .m{transform-box:fill-box;transform-origin:50% 50%;transition:transform .4s cubic-bezier(.3,2,.5,1)}
+#arco .m:hover{transform:scale(1.22) rotate(8deg)}
+.toca #arco .m{animation:a-pop .6s cubic-bezier(.3,1.9,.5,1) calc(var(--i)*60ms) backwards}
+.trilho{position:relative}
+.trilho u{position:absolute;top:-6px;bottom:-6px;width:4px;margin-left:-2px;border-radius:2px;background:#fff;animation:pulsa 1.2s ease-in-out infinite alternate}
+@keyframes pulsa{to{opacity:.35}}
+#semana.toca i{animation:cresce .9s var(--ease) calc(var(--i)*80ms) backwards;transform-origin:0 50%}
+@keyframes cresce{from{transform:scaleX(0)}}
+.fichas span{transition:transform .3s cubic-bezier(.3,2,.5,1),background .15s}
+.fichas label:hover span{transform:translateY(-3px)}
+.fichas input:checked+span{transform:scale(1.04)}
+
+/* horarios */
+.horas{background:var(--vinho);color:var(--branco)}
+.horas :focus-visible{outline-color:var(--sol)}
+.horas .cab{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:end;justify-content:space-between;margin-bottom:40px}
+.estado{display:inline-flex;align-items:center;gap:12px;font-weight:600;font-size:19px}
+.estado::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--lingua);flex:none}
+.estado.sim::before{background:var(--sol)}
+.dia{display:grid;grid-template-columns:150px minmax(0,1fr) 110px;gap:4px 24px;align-items:center;padding:9px 0}
+.dia .trilho{height:34px;border-radius:12px;background:#ffffff14}
+.dia .trilho i{display:block;height:100%;border-radius:12px;background:var(--rosa)}
+.dia b{font:600 20px/1.2 var(--titulo);text-align:right}
+.dia.hoje .trilho i{background:var(--sol)}
+.dia.hoje>span:first-child{font-weight:700;color:var(--sol)}
+.dia small{grid-column:2/-1;font-size:15px;color:var(--rosa)}
+
+/* agendar */
+.agenda{background:var(--rosa)}
+.agenda .dentro{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px clamp(32px,6vw,88px);align-items:start}
+form{display:grid;gap:26px;margin-top:32px}
+label.campo,legend{display:block;font-weight:600;margin-bottom:10px;padding:0}
+input[type=text],select{width:100%;min-height:54px;padding:12px 18px;border:2px solid transparent;border-radius:16px;background:var(--branco)}
+input[type=text]:focus,select:focus{outline:0;border-color:var(--vinho)}
+.fichas{display:flex;flex-wrap:wrap;gap:10px}
+.fichas label{position:relative;cursor:pointer}
+.fichas input{position:absolute;opacity:0;inset:0;margin:0;width:100%;height:100%;cursor:pointer}
+.fichas span{display:block;padding:11px 18px;min-height:48px;border-radius:14px;background:var(--branco);font-weight:500}
+.fichas input:checked+span{background:var(--vinho);color:var(--branco)}
+.fichas input:focus-visible+span{outline:3px solid var(--vinho);outline-offset:3px}
+.previa{position:sticky;top:104px}
+.balao{position:relative;background:var(--branco);border-radius:26px 26px 6px 26px;padding:24px 26px;font-size:18px;white-space:pre-line;overflow-wrap:anywhere;margin:12px 0 20px}
+.previa .bt{width:100%}
+.previa small{display:block;margin-top:14px;font-size:15px}
+
+/* onde */
+.onde .dentro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:36px clamp(32px,5vw,72px);align-items:center}
+address{font-style:normal;font-size:20px;margin:20px 0 26px}
+address b{font:700 26px/1.25 var(--titulo);display:block;margin-bottom:4px}
+.mapa{height:clamp(340px,40vw,500px);border-radius:32px;overflow:hidden;background:var(--rosa)}
+.mapa iframe{width:100%;height:100%;border:0;display:block}
+
+footer{background:var(--vinho);color:var(--branco)}
+footer .dentro{display:flex;flex-wrap:wrap;gap:32px 64px;justify-content:space-between;align-items:end;padding-block:clamp(44px,6vw,72px)}
+footer .nome{font:800 clamp(34px,5vw,60px)/1 var(--titulo);letter-spacing:-.025em}
+footer p{margin-top:12px;color:var(--rosa)}
+footer .fone{font:700 clamp(26px,3vw,38px)/1 var(--titulo);text-decoration:none}
+footer ul{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:14px}
+footer li a,footer li button{display:inline-block;padding:10px 0;background:none;border:0;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+footer :focus-visible{outline-color:var(--sol)}
+
+.barra{display:none}
+.aviso{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--sol);color:var(--vinho);font-weight:600;padding:12px 22px;border-radius:999px;z-index:40;white-space:nowrap}
+
+@media(max-width:900px){
+nav{display:none}
+.abre .texto{grid-template-columns:minmax(0,1fr);gap:16px}
+.cartao,.cartao:nth-child(-n+3){grid-column:span 6}
+.cartao:first-child{grid-column:1/-1}
+.cartao:first-child>svg{height:260px}
+.escova .dentro,.notas .dentro,.agenda .dentro,.onde .dentro{grid-template-columns:minmax(0,1fr)}
+.previa{position:static}
+.dente .t{display:none}
+.dente{box-shadow:inset -3px -4px 0 #f3dfe3;padding:0}
+.dente[aria-pressed=true]{box-shadow:inset -3px -4px 0 #f0b91f}
+}
+@media(max-width:600px){
+body{font-size:16px;padding-bottom:76px}
+header .bt{display:none}
+.abre .acoes{display:none}
+.boca{height:410px}
+.fala{width:80%;bottom:5%}
+.boca ellipse{rx:62px;ry:62px}.boca ellipse:last-of-type{rx:61px}
+.cartao,.cartao:nth-child(-n+3){grid-column:1/-1}
+.cartao>svg,.cartao:first-child>svg{height:200px}
+.curva{height:56px}
+.temcurva{padding-top:96px}
+.escova .acoes .bt{padding-inline:18px}
+.dia{grid-template-columns:minmax(0,1fr) auto;gap:6px 12px}
+.dia .trilho{grid-column:1/-1;grid-row:2;height:20px;border-radius:8px}
+.dia .trilho i{border-radius:8px}
+.dia small{grid-column:1/-1}
+.barra{display:grid;grid-template-columns:1fr 1.5fr;gap:10px;position:fixed;inset:auto 0 0;z-index:20;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--branco);box-shadow:0 -2px 0 var(--rosa)}
+.barra .bt{padding:10px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <header><nav class="wrap" aria-label="Principal"><a class="brand" href="#inicio">Dra. Janaína Nascimento</a><div class="links"><a href="#servicos">Serviços</a><a href="#horarios">Horários</a><a href="#local">Como chegar</a></div><a class="button" href="#agendar">Agendar</a></nav></header>
-  <main id="inicio">
-    <section class="hero">
-      <div class="wrap"><div><h1>Dra. Janaína Nascimento</h1><p>Dentista na Vila Maracanã, São Paulo. Atendimento para adultos e crianças, de segunda a sábado.</p><div class="actions"><a class="button" href="#agendar">Pedir um horário</a><a class="button light" href="tel:+5511983315414">(11) 98331-5414</a></div></div>
-      <div class="tooth-card"><div><div class="tooth">🦷</div><h3 id="serviceTitle">Clareamento dental</h3><p id="serviceText">Clareamento com avaliação antes.</p></div></div></div>
-    </section>
-    <div class="ticker"><div>Implantes • Clareamento • Facetas • Extração de siso • Atendimento infantil • Botox</div></div>
-    <section id="servicos"><div class="wrap"><h2>Serviços do consultório</h2><div class="services" id="serviceList"></div></div></section>
-    <section class="hours" id="horarios"><div class="wrap"><div class="hours-head"><h2>Horários de atendimento</h2><div class="open-now" id="openStatus">Segunda a sábado, a partir das 9h</div></div><div class="week" id="week"></div></div></section>
-    <section class="booking" id="agendar"><div class="wrap booking-grid"><div><h2>Peça seu horário</h2><form class="form" id="form">
-      <div class="field"><label for="name">Seu nome</label><input id="name" autocomplete="given-name" placeholder="Como podemos chamar você?"></div>
-      <div class="field"><label for="service">Serviço</label><select id="service"></select></div>
-      <fieldset style="border:0;padding:0"><legend><strong>Melhor dia</strong></legend><div class="chips" id="days"></div></fieldset>
-      <fieldset style="border:0;padding:0"><legend><strong>Período</strong></legend><div class="chips" id="periods"></div></fieldset>
-    </form></div><div class="preview"><strong>Sua mensagem fica assim</strong><div class="message" id="message"></div><a class="button" id="send" href="https://wa.me/5511983315414" target="_blank" rel="noopener">Enviar pelo WhatsApp</a></div></div></section>
-    <section id="local"><div class="wrap location"><div><h2>Na Estrada de Itapecerica</h2><address><strong>Estr. de Itapecerica, 2413, sala 02</strong><br>Vila Maracanã, São Paulo - SP<br>CEP 05835-005</address><div class="actions"><a class="button" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Estr.%20de%20Itapecerica%2C%202413%20-%20Vila%20Maracan%C3%A3%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2005835-005">Traçar rota</a><button class="button secondary" id="copy" type="button">Copiar endereço</button></div></div><div class="map"><iframe title="Mapa do consultório" loading="lazy" src="https://www.google.com/maps?q=Estrada%20de%20Itapecerica%2C%202413%2C%20S%C3%A3o%20Paulo%20-%20SP&output=embed"></iframe></div></div></section>
-  </main>
-  <footer><div class="wrap footer-grid"><div><h2>Dra. Janaína Nascimento</h2><p>Dentista</p></div><div><a href="tel:+5511983315414">(11) 98331-5414</a></div></div></footer>
-  <div class="mobile-bar"><a class="button secondary" href="tel:+5511983315414">Ligar</a><a class="button" href="#agendar">Pedir um horário</a></div>
-  <div class="toast" id="toast" hidden></div>
-  <script>
-    const services=[
-      ['clareamento','Clareamento dental','Clareia o tom natural dos dentes, com acompanhamento odontológico.'],
-      ['implantes','Implantes dentários','Reposição fixa de dentes perdidos.'],
-      ['facetas','Facetas de resina composta','Ajuste de forma, cor e pequenos espaços.'],
-      ['siso','Extração de siso','Avaliação e remoção de terceiros molares.'],
-      ['infantil','Atendimento infantil','Cuidado preventivo para crianças.'],
-      ['duvida','Ainda não sei','Conte o que está sentindo e tire suas dúvidas.']
-    ];
-    const hours=[[9,18],[9,18],[9,18],[9,18],[9,18],[9,15]];
-    const dayNames=['Domingo','Segunda-feira','Terça-feira','Quarta-feira','Quinta-feira','Sexta-feira','Sábado'];
-    const list=document.getElementById('serviceList');
-    list.innerHTML=services.map((s,i)=>`<article class="card" style="--card:${['#ffd23f','#4a0a1e','#ffbcc4','#ff8794','#ffd23f','#fff0f2'][i]};${i===1?'color:#fff':''}"><h3>${s[1]}</h3><p>${s[2]}</p><a href="#agendar" data-service="${i}">Pedir horário</a></article>`).join('');
-    document.getElementById('service').innerHTML=services.map(s=>`<option>${s[1]}</option>`).join('');
-    const week=document.getElementById('week'),now=new Date();
-    week.innerHTML=[1,2,3,4,5,6,0].map(d=>{const r= d?hours[d-1]:null;const today=d===now.getDay();return `<div class="day${today?' today':''}"><strong>${dayNames[d].replace('-feira','')}</strong><span>${d===0?'Fechado':`${r[0]}h às ${r[1]}h`}</span></div>`}).join('');
-    const chips=document.getElementById('days');const options=[];
-    for(let i=0;i<6 && options.length<6;i++){const d=new Date();d.setDate(d.getDate()+i);if(d.getDay()!==0)options.push(d)}
-    chips.innerHTML=options.map((d,i)=>`<label class="chip"><input type="radio" name="day" value="${i}"${i===0?' checked':''}><span>${dayNames[d.getDay()].split('-')[0]}, ${d.getDate()}/${d.getMonth()+1}</span></label>`).join('');
-    document.getElementById('periods').innerHTML=['manhã','tarde'].map((p,i)=>`<label class="chip"><input type="radio" name="period" value="${p}"${i===0?' checked':''}><span>${p[0].toUpperCase()+p.slice(1)}</span></label>`).join('');
-    function updateMessage(){const name=document.getElementById('name').value.trim();const service=document.getElementById('service').value;const day=document.querySelector('input[name="day"]:checked');const period=document.querySelector('input[name="period"]:checked');if(!day||!period)return;const d=options[+day.value];const text=`Olá, Dra. Janaína!${name?` Meu nome é ${name}.`:''}\nGostaria de um horário para: ${service}.\nMelhor para mim: ${dayNames[d.getDay()].toLowerCase()}, ${d.getDate()}/${d.getMonth()+1}, no período da ${period.value}.`;document.getElementById('message').textContent=text;document.getElementById('send').href=`https://wa.me/5511983315414?text=${encodeURIComponent(text)}`}
-    document.getElementById('form').addEventListener('input',updateMessage);updateMessage();
-    list.addEventListener('click',e=>{const a=e.target.closest('[data-service]');if(a){const i=+a.dataset.service;document.getElementById('service').selectedIndex=i;document.getElementById('serviceTitle').textContent=services[i][1];document.getElementById('serviceText').textContent=services[i][2];updateMessage()}}); 
-    const copyAddress='Estr. de Itapecerica, 2413 - sala 02 - Vila Maracanã, São Paulo - SP, 05835-005';
-    document.getElementById('copy').onclick=async()=>{try{await navigator.clipboard.writeText(copyAddress)}catch(e){}}; 
-  </script>
+<a class="pular" href="#servicos">Pular para os serviços</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-siso" viewBox="0 0 24 24"><path d="M5 9c0-3 2-4 4-3.500 1.500.4 1.500.4 3 0C14.500 5 17 6 17 9c0 4-1.500 5-2 9-.3 2.500-2.500 2.500-3-.5-.3-2-1.700-2-2 0-.5 3-2.700 3-3 .5C6.500 14 5 13 5 9z"/><path d="M20 12V4m-2 2 2-2 2 2"/></symbol>
+<symbol id="i-implante" viewBox="0 0 24 24"><path d="M7 7c0-3 2-4 5-4s5 1 5 4c0 1.500-1 3-2 3H9c-1 0-2-1.500-2-3zM10 10v8l2 3 2-3v-8M8.500 13.500l7-1M8.500 17l7-1"/></symbol>
+<symbol id="i-ponte" viewBox="0 0 24 24"><path d="M2 6h20M3 6v7c0 4 5 4 5 0V6M9.500 6v8c0 4 5 4 5 0V6M16 6v7c0 4 5 4 5 0V6"/></symbol>
+<symbol id="i-clarear" viewBox="0 0 24 24"><path d="M10 4c1 5 2 6 7 7-5 1-6 2-7 7-1-5-2-6-7-7 5-1 6-2 7-7zM18.500 3v4M16.500 5h4M18.500 17v4M16.500 19h4"/></symbol>
+<symbol id="i-faceta" viewBox="0 0 24 24"><path d="M4 5h7v9c0 6-7 6-7 0zM15 5h5v9c0 4-2 5.500-5 4.500zM7 9v4"/></symbol>
+<symbol id="i-infantil" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8.500"/><path d="M8 15c1.500 3.500 6.500 3.500 8 0zM9 10.500v.5M15 10.500v.5M12 4.500c-1-2 1-3 2-2"/></symbol>
+<symbol id="i-botox" viewBox="0 0 24 24"><path d="m3 21 5-5M7 13l4 4 7-7-4-4zM16 8l3-3M17 3l4 4M10.500 10.500l1.500 1.500"/></symbol>
+<symbol id="i-duvida" viewBox="0 0 24 24"><path d="M8 9c0-5 8-5 8 0 0 3-4 3-4 6.500M12 20v.1"/></symbol>
+<symbol id="i-fone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500zM8.500 10h.1M12 10h.1M15.500 10h.1"/></symbol>
+</defs></svg>
+
+<header><div class="dentro">
+<a class="marca" href="#inicio"><svg viewBox="0 0 40 30" aria-hidden="true"><path d="M1 3q19 9 38 0c0 17-9 26-19 26S1 20 1 3z" fill="#4a0a1e"/><path d="M5 6.500q15 6 30 0l-2 8q-13 4.500-26 0z" fill="#fff"/></svg>Dra. Janaína Nascimento</a>
+<nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#horarios">Horários</a><a href="#local">Como chegar</a></nav>
+<a class="bt" href="#agendar">Agendar</a>
+</div></header>
+
+<main id="inicio">
+<section class="abre">
+<div class="texto dentro">
+<h1>Dra. Janaína Nascimento</h1>
+<div><p>Dentista na Vila Maracanã, São Paulo. Atende adultos e crianças, de segunda a sábado. Toque em um dente para escolher o serviço.</p>
+<div class="acoes"><a class="bt" href="#agendar"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg>Pedir um horário</a><a class="bt linha" href="tel:+5511983315414"><svg class="i" aria-hidden="true"><use href="#i-fone"/></svg>(11) 98331-5414</a></div></div>
+</div>
+<div class="boca" id="boca" role="group" aria-label="Escolha um serviço">
+<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+<defs><clipPath id="cl"><path id="labio" d="M0 2Q50 26 100 2C100 68 78 100 50 100S0 68 0 2z"/></clipPath></defs>
+<g clip-path="url(#cl)"><path d="M0 0h100v100H0z" fill="#4a0a1e"/><path d="M0 0Q50 26 100 0V12Q50 36 0 12z" fill="#e23f5b"/>
+<ellipse cx="50" cy="104" rx="40" ry="56" fill="#e86a7a"/><ellipse cx="50" cy="107" rx="39" ry="56" fill="#ff8794"/></g></svg>
+<div class="fala" aria-live="polite"><h2 id="fn">Clareamento dental</h2><p id="fd">Para clarear o tom dos dentes, com avaliação antes.</p><a class="bt" id="fa" href="#agendar">Pedir um horário</a></div>
+</div>
+<div class="pe"></div>
+</section>
+<div class="corre" aria-hidden="true"><div id="corre"></div></div>
+
+<section class="faixa" id="servicos"><div class="dentro">
+<h2>Serviços do consultório</h2>
+<div id="lista"></div>
+</div></section>
+
+<section class="faixa escova" id="escovar">
+<div class="dentro">
+<div><h2 id="et">Pegue a escova e deixe tudo brilhando</h2><p id="ep">Passe o mouse ou o dedo de um lado para o outro. Os bichinhos não gostam nada disso.</p></div>
+<div><div class="placar"><b id="pct">0%</b><span><i id="bar"></i></span></div>
+<div class="acoes"><button class="bt claro" id="auto" type="button">Escovar por mim</button><a class="bt" href="#agendar">Pedir um horário</a></div></div>
+</div>
+<div class="banho parada" id="banho" aria-hidden="true">
+<canvas id="limpo"></canvas><canvas id="sujo"></canvas><div id="bichos"></div><canvas id="espuma"></canvas>
+<svg id="cabo" viewBox="0 0 360 220"><g><g transform="rotate(24 60 46)">
+<rect x="112" y="38" width="250" height="22" rx="11" fill="#e0a90f"/><rect x="112" y="34" width="250" height="20" rx="10" fill="#ffd23f"/><rect x="190" y="38" width="130" height="6" rx="3" fill="#fff" opacity=".6"/>
+<rect x="0" y="22" width="126" height="52" rx="24" fill="#e0a90f"/><rect x="0" y="18" width="126" height="50" rx="24" fill="#ffd23f"/>
+<g fill="#fff"><rect x="14" y="26" width="15" height="34" rx="6"/><rect x="33" y="26" width="15" height="34" rx="6" fill="#ff8794"/><rect x="52" y="26" width="15" height="34" rx="6"/><rect x="71" y="26" width="15" height="34" rx="6" fill="#ff8794"/><rect x="90" y="26" width="15" height="34" rx="6"/></g>
+</g></g></svg>
+</div>
+</section>
+
+<section class="faixa notas" id="avaliacoes"><div class="dentro">
+<div class="arcada"><svg id="arco" viewBox="0 0 400 350" aria-hidden="true"></svg><b>5,0</b><span>16 avaliações no Google</span></div>
+<div><h2>Nota máxima, do primeiro ao último dente</h2>
+<p>Uma arcada adulta completa tem 16 dentes. É também o número de avaliações que o consultório recebeu no Google.</p>
+<a class="bt" href="https://maps.google.com/?cid=15410071613460347671" target="_blank" rel="noopener">Ler as avaliações no Google</a></div>
+</div></section>
+
+<section class="faixa horas" id="horarios"><div class="dentro">
+<div class="cab"><h2>Aberto também aos sábados</h2><p class="estado" id="estado">Segunda a sábado, a partir das 9h</p></div>
+<div id="semana"></div>
+</div></section>
+
+<section class="faixa agenda" id="agendar"><div class="dentro">
+<div><h2>Peça seu horário em quatro toques</h2>
+<form id="form">
+<div><label class="campo" for="nome">Seu nome</label><input type="text" id="nome" autocomplete="given-name" maxlength="60" placeholder="Como podemos chamar você?"></div>
+<div><label class="campo" for="servico">Serviço</label><select id="servico"></select></div>
+<fieldset><legend>Melhor dia</legend><div class="fichas" id="dias"></div></fieldset>
+<fieldset><legend>Período</legend><div class="fichas" id="periodos"></div></fieldset>
+</form></div>
+<div class="previa"><p><b>Sua mensagem fica assim</b></p>
+<div class="balao" id="msg"></div>
+<a class="bt" id="enviar" target="_blank" rel="noopener" href="https://wa.me/5511983315414"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg>Enviar pelo WhatsApp</a>
+<small>O horário só vale depois da confirmação do consultório. Se preferir, ligue para <a href="tel:+5511983315414">(11)&nbsp;98331-5414</a>.</small></div>
+</div></section>
+
+<section class="faixa onde" id="local"><div class="dentro">
+<div><h2>Na Estrada de Itapecerica</h2>
+<address><b>Estr. de Itapecerica, 2413, sala 02</b>Vila Maracanã, São Paulo, SP<br>CEP 05835-005</address>
+<div class="acoes"><a class="bt" href="https://www.google.com/maps/dir/?api=1&amp;destination=Estr.%20de%20Itapecerica%2C%202413%20-%20Vila%20Maracan%C3%A3%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2005835-005" target="_blank" rel="noopener">Traçar rota</a><button class="bt linha" id="copiar" type="button">Copiar endereço</button></div></div>
+<div class="mapa"><iframe title="Mapa do consultório da Dra. Janaína Nascimento" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Estr.%20de%20Itapecerica%2C%202413%20-%20Vila%20Maracan%C3%A3%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2005835-005&amp;z=16&amp;hl=pt-BR&amp;output=embed"></iframe></div>
+</div></section>
+</main>
+
+<footer class="faixa" style="padding-block:0"><div class="dentro">
+<div><div class="nome">Dra. Janaína Nascimento</div><p id="cro">Dentista</p></div>
+<div><a class="fone" href="tel:+5511983315414">(11) 98331-5414</a>
+<ul><li><button type="button" id="salvar">Salvar contato</button></li><li><button type="button" id="partilhar">Compartilhar</button></li><li><a href="#inicio">Voltar ao topo</a></li></ul></div>
+</div></footer>
+
+<div class="barra"><a class="bt linha" href="tel:+5511983315414"><svg class="i" aria-hidden="true"><use href="#i-fone"/></svg>Ligar</a><a class="bt" href="#agendar">Pedir um horário</a></div>
+<div class="aviso" id="aviso" role="status" hidden></div>
+
+<script>
+{
+/* ===== Dados fáceis de editar ===== */
+const CRO = ''; // preencha com o registro, ex.: 'CRO-SP 000000'. Aparece no rodapé.
+const ZAP = '5511983315414';
+const ENDERECO = 'Estr. de Itapecerica, 2413 - sala 02 - Vila Maracanã, São Paulo - SP, 05835-005';
+const HORAS = [null,[9,18],[9,18],[9,18],[9,18],[9,18],[9,15]]; // domingo a sábado
+const FERIADOS = {'1-1':'Ano Novo','4-21':'Tiradentes','5-1':'Dia do Trabalho','9-7':'Independência','10-12':'Nossa Senhora Aparecida','11-2':'Finados','11-15':'Proclamação da República','11-20':'Consciência Negra','12-25':'Natal'};
+// ordem dos dentes no sorriso, da esquerda para a direita
+const SERV = [
+ {id:'siso',n:'Extração de siso',c:'Para o dente do fundo que dói, inflama ou nasce torto.',d:'Remoção do terceiro molar quando ele dói, inflama ou não tem espaço para nascer.'},
+ {id:'implante',n:'Implantes dentários',c:'Para repor um dente perdido, com apoio fixo no osso.',d:'Um pino fixado no osso faz o papel da raiz e sustenta o novo dente.'},
+ {id:'ponte',n:'Dentaduras e pontes',c:'Para voltar a mastigar quando faltam vários dentes.',d:'Próteses que repõem um, vários ou todos os dentes, conforme cada caso.'},
+ {id:'clarear',n:'Clareamento dental',c:'Para clarear o tom dos dentes, com avaliação antes.',d:'Clareia o tom natural dos dentes, com acompanhamento de dentista.'},
+ {id:'faceta',n:'Facetas de resina composta',c:'Para ajustar forma, cor e pequenos espaços.',d:'Camadas de resina na frente do dente ajustam forma, cor e pequenos espaços.'},
+ {id:'infantil',n:'Atendimento infantil',c:'Para cuidar dos dentes das crianças desde cedo.',d:'Consultas para crianças, dos dentes de leite à troca pelos permanentes.'},
+ {id:'botox',n:'Aplicação de botox',c:'Aplicação de toxina botulínica, com avaliação antes.',d:'Aplicação de toxina botulínica feita no consultório, depois de avaliação.'},
+ {id:'duvida',n:'Ainda não sei',c:'Conte o que está sentindo e tire suas dúvidas.'}
+];
+const calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* cenas animadas dos serviços */
+const DT = 'M-30-28C-30-46-12-44 0-38 12-44 30-46 30-28 30-8 22-2 20 18 18 38 8 36 6 20 4 8-4 8-6 20-8 36-18 38-20 18-22-2-30-8-30-28z';
+const dt = (x,y,s=1,extra='',cor='#fff') => `<g transform="translate(${x} ${y}) scale(${s})"><path ${extra} d="${DT}" fill="${cor}"/><path d="M20-36C25-10 14 0 13 27 18 25 19 24 20 18 22-2 30-8 30-28 30-34 26-37 20-36z" fill="#4a0a1e" opacity=".1"/></g>`;
+const GENG = '<path d="M0 112Q100 98 200 112V152H0z" fill="#e23f5b"/><path d="M0 112Q100 98 200 112V118Q100 104 0 118z" fill="#ff8794"/>';
+const brilhoSvg = (x,y,s,d) => `<g transform="translate(${x} ${y}) scale(${s})"><path class="a-pop" style="--d:${d}s" d="M0-12Q2-2 12 0 2 2 0 12-2 2-12 0-2-2 0-12z" fill="#fff"/></g>`;
+const coroa = (x,y) => `<path transform="translate(${x} ${y})" d="M-28 20C-34-10-26-26-10-22 0-18 0-18 10-22 26-26 34-10 28 20z" fill="#fff"/>`;
+const CENAS = {
+ clarear:['#ffd23f','',dt(100,80,1.45,'class="a-cor"')+brilhoSvg(42,48,1.3,1.2)+brilhoSvg(160,36,1.7,1.4)+brilhoSvg(158,108,1,1.6)],
+ faceta:['#ffbcc4','',dt(104,80,1.35,'','#ffe3a6')+`<g transform="translate(100 78) scale(1.35)"><path class="a-capa" d="M-30-28C-30-46-12-44 0-38 12-44 26-44 26-28 26-10 20-4 16 6 6 0-6 0-16 6-22-4-30-8-30-28z" fill="#fff" stroke="#e23f5b" stroke-width="2.500"/></g>`],
+ botox:['#ff8794','','<g transform="rotate(38 100 75)"><rect x="84" y="34" width="32" height="62" rx="8" fill="#fff"/><rect x="89" y="62" width="22" height="30" rx="5" fill="#ffd23f"/><g class="a-embolo"><rect x="96" y="6" width="8" height="54" fill="#4a0a1e"/><rect x="82" y="0" width="36" height="9" rx="4" fill="#4a0a1e"/><rect x="88" y="54" width="24" height="9" rx="3" fill="#4a0a1e"/></g><path d="M78 34h44M94 96h12v8H94z" stroke="#4a0a1e" stroke-width="6" stroke-linecap="round" fill="#4a0a1e"/><path d="M100 106v26" stroke="#4a0a1e" stroke-width="3" stroke-linecap="round"/></g><path class="a-gota" d="M58 126c7 9 8 12 8 15a8 8 0 0 1-16 0c0-3 1-6 8-15z" fill="#ffd23f"/>'],
+ implante:['#4a0a1e','#fff',GENG+'<g class="a-desce"><g><path d="M92 76h16l-2 52-6 12-6-12z" fill="#d9c9d0"/><g class="a-rosca" stroke="#7a3a4c" stroke-width="3.500" stroke-linecap="round"><path d="M88 90l24-5M88 101l24-5M89 112l22-5M91 123l18-4"/></g></g></g><g class="a-desce" style="--d:1.200s">'+coroa(100,58)+'</g>'],
+ ponte:['#ffbcc4','','<rect x="33" y="76" width="24" height="50" rx="9" fill="#ffe3a6"/><rect x="143" y="76" width="24" height="50" rx="9" fill="#ffe3a6"/>'+GENG+'<g class="a-desce" style="--d:.2s"><path d="M45 74h110" stroke="#f3dfe3" stroke-width="26"/>'+coroa(45,80)+coroa(100,80)+coroa(155,80)+'</g>'],
+ infantil:['#ffd23f','','<ellipse cx="100" cy="138" rx="42" ry="6" fill="#e0a90f"/><g class="a-pulo">'+dt(100,84,1.4)+'<g fill="#4a0a1e"><circle cx="86" cy="62" r="4.500"/><circle cx="114" cy="62" r="4.500"/><path d="M88 72q12 5 24 0c0 9-5 13-12 13s-12-4-12-13z"/></g><g fill="#ff8794"><circle cx="75" cy="72" r="5"/><circle cx="125" cy="72" r="5"/></g></g>'],
+ siso:['#ff8794','',dt(34,92,.95)+dt(92,92,.95)+'<g class="a-sai">'+dt(156,50,.95)+'</g>'+GENG+'<ellipse cx="156" cy="110" rx="19" ry="5" fill="#4a0a1e"/>']
+};
+const ORDEM = ['clarear','faceta','botox','implante','ponte','infantil','siso'];
+
+const $ = id => document.getElementById(id);
+const ico = id => `<svg class="i" aria-hidden="true"><use href="#i-${id}"/></svg>`;
+const DIAS = ['Domingo','Segunda-feira','Terça-feira','Quarta-feira','Quinta-feira','Sexta-feira','Sábado'];
+const agora = () => new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+const mais = (d,n) => new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+const feriado = d => FERIADOS[(d.getMonth()+1)+'-'+d.getDate()];
+
+if (CRO) $('cro').textContent = 'Dentista, ' + CRO;
+
+/* serviços */
+$('lista').innerHTML = ORDEM.map(id => {
+  const s = SERV.find(x => x.id === id), [f,c,cena] = CENAS[id];
+  return `<article class="cartao" style="--f:${f}${c?';--c:'+c:''}"><svg viewBox="0 0 200 150" aria-hidden="true">${cena}</svg><h3>${s.n}</h3><p>${s.d}</p><a href="#agendar" data-s="${id}" aria-label="Pedir horário para ${s.n}">Pedir horário</a></article>`;
+}).join('');
+$('servico').innerHTML = SERV.map(s => `<option value="${s.id}">${s.n}</option>`).join('');
+
+/* sorriso */
+const boca = $('boca'), larg = [10.4,11.3,11.9,13.4,13.4,11.9,11.3,10.4], alt = [25,28,31,34,34,31,28,25];
+const soma = larg.reduce((a,b) => a+b);
+let x = (100-soma)/2;
+const dentes = SERV.map((s,i) => {
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'dente'; b.dataset.id = s.id; b.setAttribute('aria-label',s.n);
+  b.innerHTML = ico(s.id) + `<span class="t">${s.n}</span>`;
+  const t = (x+larg[i]/2)/100; x += larg[i];
+  Object.assign(b.style,{left:t*100+'%',top:6+48*t*(1-t)+'%',width:larg[i]-.5+'%',height:alt[i]+'%'});
+  b.style.setProperty('--i',i);
+  b.onclick = () => { escolher(s.id); const q = b.getBoundingClientRect(); brilhar(q.left+q.width/2,q.top+q.height*.6,10); };
+  boca.insertBefore(b,boca.querySelector('.fala'));
+  return {b,t};
+});
+const girar = () => { const fino = boca.clientWidth<600, r = boca.clientHeight/boca.clientWidth*(fino?.45:1);
+  $('labio').setAttribute('d',fino ? 'M0 2Q50 26 100 2V52C100 86 82 100 50 100S0 86 0 52z' : 'M0 2Q50 26 100 2C100 68 78 100 50 100S0 68 0 2z');
+  dentes.forEach(({b},i) => b.style.height = alt[i]*(fino?.74:1)+'%');
+  for (const {b,t} of dentes) b.style.setProperty('--r',Math.atan(.48*(1-2*t)*r)*180/Math.PI+'deg'); };
+const obsBoca = new ResizeObserver(girar); obsBoca.observe(boca);
+
+let atual;
+function escolher(id,soMostrar){
+  const s = SERV.find(k => k.id === id);
+  if (atual && atual!==id && !calmo) document.querySelector('.fala h2').animate([{transform:'translateY(14px) scale(.92)',opacity:.2},{transform:'none',opacity:1}],{duration:320,easing:'cubic-bezier(.3,1.7,.5,1)'});
+  atual = id;
+  dentes.forEach(({b}) => b.setAttribute('aria-pressed',b.dataset.id === id));
+  $('fn').textContent = s.n; $('fd').textContent = s.c;
+  $('fa').textContent = id === 'duvida' ? 'Tirar uma dúvida' : 'Pedir um horário';
+  if (!soMostrar) { $('servico').value = id; mensagem(); }
+}
+function brilhar(x,y,n){
+  if (calmo) return;
+  for (let k=0;k<n;k++){
+    const e = document.createElement('i'), a = Math.random()*6.283, r = 50+Math.random()*110;
+    e.className = 'estrela'; e.style.cssText = `left:${x}px;top:${y}px;background:${['#ffd23f','#fff','#e23f5b'][k%3]}`;
+    document.body.append(e);
+    e.animate([{transform:'scale(0)'},{transform:`translate(${Math.cos(a)*r*.7}px,${Math.sin(a)*r*.7}px) scale(1.5) rotate(90deg)`,offset:.4},{transform:`translate(${Math.cos(a)*r}px,${Math.sin(a)*r+30}px) scale(0) rotate(200deg)`}],{duration:700+Math.random()*500,easing:'ease-out'}).onfinish = () => e.remove();
+  }
+}
+
+/* arcada com 16 dentes, um por avaliação */
+{
+  const P = [], N = 400;
+  for (let k=0;k<=N;k++){ const a = Math.PI*(1-k/N); P.push([200+158*Math.cos(a),318-272*Math.sin(a)]); }
+  const L = [0]; for (let k=1;k<=N;k++) L.push(L[k-1]+Math.hypot(P[k][0]-P[k-1][0],P[k][1]-P[k-1][1]));
+  const w = [46,48,48,39,38,40,36,44], W = [...w,...[...w].reverse()], T = W.reduce((a,b) => a+b), esc = L[N]/T;
+  const prof = [54,58,58,48,46,42,34,34], D = [...prof,...[...prof].reverse()];
+  let p = 0;
+  $('arco').innerHTML = W.map((v,i) => {
+    const m = (p+v/2)*esc; p += v;
+    const k = Math.min(N-1,Math.max(1,L.findIndex(q => q >= m))), [cx,cy] = P[k];
+    const g = Math.atan2(P[k+1][1]-P[k-1][1],P[k+1][0]-P[k-1][0])*180/Math.PI, a = v*esc-4, h = D[i];
+    return `<g transform="translate(${cx.toFixed(1)} ${cy.toFixed(1)}) rotate(${g.toFixed(1)})"><g class="m" style="--i:${i}"><rect x="${-a/2}" y="${-h/2+4}" width="${a}" height="${h}" rx="14" fill="#e0a90f"/><rect x="${-a/2}" y="${-h/2}" width="${a}" height="${h}" rx="14" fill="#fff"/>${h>44?`<path d="M${-a/5} 0H${a/5}M0 ${-h/6}V${h/6}" stroke="#ffbcc4" stroke-width="4" stroke-linecap="round"/>`:''}</g></g>`;
+  }).join('');
+}
+
+/* horários */
+function semana(){
+  const h = agora(), hoje = h.getDay(), hora = h.getHours()+h.getMinutes()/60;
+  $('semana').innerHTML = [1,2,3,4,5,6,0].map((d,i) => {
+    const r = HORAS[d], f = feriado(mais(h,(d-hoje+7)%7));
+    return `<div class="dia${d===hoje?' hoje':''}"><span>${DIAS[d]}${d===hoje?', hoje':''}</span><div class="trilho">${r?`<i style="--i:${i};margin-left:${(r[0]-8)/11*100}%;width:${(r[1]-r[0])/11*100}%"></i>`:''}${d===hoje&&hora>8&&hora<19?`<u style="left:${(hora-8)/11*100}%"></u>`:''}</div><b>${r?`${r[0]}h–${r[1]}h`:'Fechado'}</b>${f&&r?`<small>${f}: os horários podem variar. Confirme por telefone.</small>`:''}</div>`;
+  }).join('');
+  const r = HORAS[hoje], e = $('estado'), aberto = r && hora>=r[0] && hora<r[1], f = feriado(h);
+  e.classList.toggle('sim',!!aberto && !f);
+  if (f && r) e.textContent = `Hoje é feriado (${f}). Confirme o horário`;
+  else if (aberto) e.textContent = `Aberto agora, até as ${r[1]}h`;
+  else { let n = r && hora<r[0] ? 0 : 1; while (!HORAS[(hoje+n)%7]) n++;
+    const q = n===0?'hoje':n===1?'amanhã':DIAS[(hoje+n)%7].toLowerCase();
+    e.textContent = `Fechado agora. Abre ${q} às ${HORAS[(hoje+n)%7][0]}h`; }
+}
+semana(); setInterval(semana,60000);
+
+/* pedido de horário */
+const opcoes = [];
+{ const h = agora();
+  for (let n=0; opcoes.length<6; n++){ const d = mais(h,n), r = HORAS[d.getDay()];
+    if (r && !(n===0 && h.getHours()>=r[1]-2)) opcoes.push(d); }
+  $('dias').innerHTML = opcoes.map((d,i) => `<label><input type="radio" name="dia" value="${i}"${i?'':' checked'}><span>${DIAS[d.getDay()].split('-')[0]}, ${d.getDate()}/${d.getMonth()+1}</span></label>`).join('');
+}
+const escolhido = n => document.querySelector(`input[name=${n}]:checked`);
+function periodos(){
+  const antes = escolhido('per')?.value, d = opcoes[+escolhido('dia').value], fim = HORAS[d.getDay()][1], h = agora();
+  const soTarde = d.toDateString()===h.toDateString() && h.getHours()>=11;
+  const l = [['manhã','Manhã, 9h às 12h'],['tarde',`Tarde, 12h às ${fim}h`]].slice(soTarde?1:0);
+  const marca = l.some(p => p[0]===antes) ? antes : l[0][0];
+  $('periodos').innerHTML = l.map(([v,t]) => `<label><input type="radio" name="per" value="${v}"${v===marca?' checked':''}><span>${t}</span></label>`).join('');
+}
+function mensagem(){
+  const nome = $('nome').value.trim(), s = SERV.find(k => k.id === $('servico').value), d = opcoes[+escolhido('dia').value];
+  const quando = `${DIAS[d.getDay()].toLowerCase()}, ${d.getDate()}/${d.getMonth()+1}, no período da ${escolhido('per').value}`;
+  const t = `Olá, Dra. Janaína!${nome?` Meu nome é ${nome}.`:''}\n` + (s.id==='duvida' ? 'Ainda não sei de qual serviço preciso e gostaria de uma avaliação.' : `Gostaria de um horário para: ${s.n}.`) + `\nMelhor para mim: ${quando}.`;
+  $('msg').textContent = t;
+  $('enviar').href = `https://wa.me/${ZAP}?text=${encodeURIComponent(t)}`;
+}
+periodos();
+$('form').addEventListener('input',e => { if (e.target.name==='dia') periodos(); if (e.target.id==='servico') escolher(e.target.value); else mensagem(); });
+$('form').addEventListener('submit',e => { e.preventDefault(); $('enviar').focus(); });
+$('lista').addEventListener('click',e => { const a = e.target.closest('[data-s]'); if (a) escolher(a.dataset.s); });
+escolher('clarear');
+
+$('fa').addEventListener('click',() => escolher(atual));
+
+/* título com letras que pulam */
+{ const h = document.querySelector('h1'), t = h.textContent; let i = 0;
+  h.setAttribute('aria-label',t);
+  h.innerHTML = t.split(' ').map(p => `<span class="p" aria-hidden="true">${[...p].map(l => `<span class="l" style="--i:${i++}">${l}</span>`).join('')}</span>`).join(' '); }
+
+/* dentes e língua seguem o mouse */
+boca.addEventListener('pointermove',e => {
+  if (calmo) return;
+  const q = boca.getBoundingClientRect(), px = (e.clientX-q.left)/q.width, py = (e.clientY-q.top)/q.height;
+  dentes.forEach(({b,t}) => b.style.setProperty('--y',26*Math.exp(-(((px-t)/.1)**2))*(py<.75?1:.3)+'px'));
+  boca.style.setProperty('--l',(px-.5)*2); boca.style.setProperty('--l2',(py-.5)*2);
+});
+boca.addEventListener('pointerleave',() => { dentes.forEach(({b}) => b.style.setProperty('--y','0px')); boca.style.setProperty('--l',0); boca.style.setProperty('--l2',0); });
+
+/* passeio automático: uma volta pelos serviços, para no primeiro toque */
+if (!calmo) {
+  const fala = boca.querySelector('.fala'); fala.removeAttribute('aria-live');
+  let k = SERV.findIndex(s => s.id==='clarear'), voltas = 0;
+  const passeio = setInterval(() => { if (scrollY > innerHeight) return; k = (k+1)%SERV.length; escolher(SERV[k].id,true); if (++voltas>=SERV.length) parar(); },2400);
+  const parar = () => { clearInterval(passeio); fala.setAttribute('aria-live','polite'); };
+  for (const ev of ['pointerenter','pointerdown','focusin']) boca.addEventListener(ev,parar,{once:true});
+}
+
+/* faixa e curvas ligadas à rolagem */
+$('corre').innerHTML = (SERV.filter(s => s.id!=='duvida').map(s => `<span>${s.n}</span><i></i>`).join('')).repeat(3);
+const curvas = [['#escovar','#fff'],['#avaliacoes','#4a0a1e'],['#horarios','#ffd23f'],['#agendar','#4a0a1e'],['#local','#ffbcc4']].map(([alvo,cor]) => {
+  const s = document.querySelector(alvo); s.classList.add('temcurva');
+  s.insertAdjacentHTML('afterbegin',`<svg class="curva" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H100Q50 130 0 0z" fill="${cor}"/></svg>`);
+  return s.querySelector('.curva path');
+});
+if (!calmo) {
+  let ult = scrollY, mola = 0, vel = 0, rodando = false;
+  const passo = () => {
+    const y = scrollY, dy = Math.max(-60,Math.min(60,y-ult)); ult = y;
+    vel += dy*.5 - mola*.12; vel *= .84; mola += vel;
+    const m = Math.max(-150,Math.min(90,mola));
+    curvas.forEach(p => p.setAttribute('d',`M0 0H100Q50 ${(130+m).toFixed(1)} 0 0z`));
+    $('corre').style.transform = `translateX(${-(y*.55)%($('corre').scrollWidth/3)}px)`;
+    if (Math.abs(vel)>.05 || Math.abs(mola)>.2 || dy) requestAnimationFrame(passo); else rodando = false;
+  };
+  addEventListener('scroll',() => { if (!rodando) { rodando = true; requestAnimationFrame(passo); } },{passive:true});
+}
+
+/* animações ao entrar na tela */
+const tocar = el => { if (calmo) return; el.classList.remove('toca'); void el.offsetWidth; el.classList.add('toca'); };
+const obsVer = new IntersectionObserver(l => l.forEach(e => {
+  if (!e.isIntersecting) return;
+  obsVer.unobserve(e.target); tocar(e.target);
+  if (e.target.id==='semana') setTimeout(() => e.target.classList.remove('toca'),2000);
+}),{threshold:.3});
+document.querySelectorAll('.cartao,.arcada,#semana').forEach(e => obsVer.observe(e));
+document.querySelectorAll('.cartao').forEach(c => {
+  c.addEventListener('pointerenter',e => { if (e.pointerType==='mouse') tocar(c); });
+  c.addEventListener('pointermove',e => { if (calmo || e.pointerType!=='mouse') return; const q = c.getBoundingClientRect();
+    c.style.setProperty('--ry',((e.clientX-q.left)/q.width-.5)*14+'deg'); c.style.setProperty('--rx',(.5-(e.clientY-q.top)/q.height)*12+'deg'); });
+  c.addEventListener('pointerleave',() => { c.style.setProperty('--rx','0deg'); c.style.setProperty('--ry','0deg'); });
+});
+$('enviar').addEventListener('pointerenter',e => { const q = e.target.getBoundingClientRect(); brilhar(q.left+q.width/2,q.top,8); });
+
+/* jogo da escova */
+{
+  const banho = $('banho'), cl = $('limpo'), cs = $('sujo'), ce = $('espuma'), cabo = $('cabo');
+  const PRAGAS = [[.1,.36],[.3,.56],[.47,.28],[.68,.55],[.88,.34]];
+  $('bichos').innerHTML = PRAGAS.map(([a,b]) => `<div class="bicho" style="left:${a*100}%;top:${b*100}%"><svg viewBox="0 0 60 56"><path d="M8 34C2 14 18 4 30 6 46 2 58 16 52 34 54 50 42 54 30 52 16 55 6 50 8 34z" fill="#7ac74f"/><path d="M16 9 10 1M44 9l6-8M4 30l-4-3M56 30l4-3" stroke="#4a0a1e" stroke-width="3" stroke-linecap="round"/><circle cx="22" cy="26" r="7" fill="#fff"/><circle cx="39" cy="26" r="7" fill="#fff"/><circle cx="23" cy="27" r="3.500" fill="#4a0a1e"/><circle cx="38" cy="27" r="3.500" fill="#4a0a1e"/><path d="M22 43q8-7 16 0" stroke="#4a0a1e" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div>`).join('');
+  const bichos = [...$('bichos').children];
+  let W, H, R, esc, pontos = [], limpos = 0, bolhas = [], ult = null, fim = false, anim = false, robo = 0, giro = 0;
+  const cx = c => c.getContext('2d');
+  const formas = () => { const n = Math.max(4,Math.round(W/190)), w = W/(n-.7);
+    return Array.from({length:n},(_,i) => { const meio = Math.abs((i+.5)/n-.5); return [i*w-w*.35+3,22,w-6,H*(.74-meio*.16)]; }); };
+  const caminho = (g,[x,y,w,h]) => { g.beginPath(); g.roundRect(x,y,w,h,[w*.2,w*.2,w*.38,w*.38]); };
+  function montar(){
+    W = banho.clientWidth; H = banho.clientHeight; R = W<600?34:58; esc = W<600?.62:1;
+    const dpr = Math.min(2,devicePixelRatio||1);
+    for (const c of [cl,cs,ce]) { c.width = W*dpr; c.height = H*dpr; cx(c).setTransform(dpr,0,0,dpr,0,0); }
+    const g = cx(cl), s = cx(cs), F = formas();
+    g.fillStyle = '#e8aeb8'; F.forEach(([x,,w],i) => { g.beginPath(); g.roundRect(x+w*.5,H*.9,w-8,H*.3,w*.25); g.fill(); });
+    g.fillStyle = '#c92c49'; g.fillRect(0,0,W,58);
+    pontos = []; limpos = 0; fim = false; ult = null; bolhas = [];
+    F.forEach(f => { const [x,y,w,h] = f;
+      caminho(g,f); g.fillStyle = '#eccfd6'; g.fill(); g.save(); g.clip();
+      const gr = g.createLinearGradient(0,y,0,y+h*.4); gr.addColorStop(0,'#ffd9d8'); gr.addColorStop(1,'#fff');
+      caminho(g,[x-10,y-10,w,h]); g.fillStyle = gr; g.fill();
+      g.fillStyle = '#fff'; g.beginPath(); g.roundRect(x+w*.14,y+h*.16,w*.09,h*.4,w*.05); g.fill(); g.restore();
+      caminho(s,f); s.fillStyle = '#f0c23d'; s.fill(); s.save(); s.clip(); s.fillStyle = '#d99a2b';
+      for (let k=0;k<7;k++){ s.beginPath(); s.ellipse(x+w*((k*.37+.13)%1),y+h*((k*.53+.1)%1),w*(.1+k%3*.05),w*(.07+k%2*.05),k,0,7); s.fill(); }
+      s.restore();
+      for (let a=x+14;a<x+w-10;a+=24) for (let b=y+14;b<y+h-14;b+=24) if (a>0&&a<W) pontos.push([a,b,0]);
+    });
+    cs.style.opacity = 1; bichos.forEach(b => b.classList.remove('foi')); placar();
+    por(W*.62,H*.5);
+  }
+  const por = (x,y) => cabo.style.transform = `translate(${x-60*esc}px,${y-46*esc}px) scale(${esc}) rotate(${giro}deg)`;
+  cabo.style.transformOrigin = '0 0';
+  function placar(){ const p = Math.min(100,Math.round(limpos/pontos.length/.93*100)); $('pct').textContent = p+'%'; $('bar').style.transform = `translateX(${p-100}%)`; return p; }
+  function esfregar(x,y){
+    banho.classList.remove('parada');
+    const de = ult || [x,y], dist = Math.hypot(x-de[0],y-de[1]);
+    giro += (Math.max(-9,Math.min(9,(x-de[0])*.5))-giro)*.3; por(x,y); ult = [x,y];
+    if (fim || !dist) return;
+    const s = cx(cs); s.save(); s.globalCompositeOperation = 'destination-out'; s.lineCap = 'round'; s.lineWidth = R*2;
+    s.beginPath(); s.moveTo(...de); s.lineTo(x,y); s.stroke(); s.restore();
+    const vx = x-de[0], vy = y-de[1], q = dist*dist;
+    const perto = (a,b,r) => { const t = Math.max(0,Math.min(1,((a-de[0])*vx+(b-de[1])*vy)/q)); return Math.hypot(a-de[0]-vx*t,b-de[1]-vy*t)<r; };
+    for (const p of pontos) if (!p[2] && perto(p[0],p[1],R)) { p[2] = 1; limpos++; }
+    bichos.forEach((b,i) => { if (!b.classList.contains('foi') && perto(PRAGAS[i][0]*W,PRAGAS[i][1]*H,R*.8)) b.classList.add('foi'); });
+    if (!calmo) for (let k=0;k<3 && bolhas.length<140;k++) bolhas.push({x:x+(Math.random()-.5)*R*2,y:y+(Math.random()-.5)*R,r:4+Math.random()*14*esc,vx:(Math.random()-.5)*1.4,vy:-.4-Math.random(),v:1});
+    if (!anim && bolhas.length) { anim = true; requestAnimationFrame(espumar); }
+    if (placar()>=100) acabou();
+  }
+  function espumar(){
+    const g = cx(ce); g.clearRect(0,0,W,H);
+    bolhas = bolhas.filter(b => (b.v -= .016)>0);
+    for (const b of bolhas){ b.x += b.vx; b.y += b.vy; g.globalAlpha = Math.min(1,b.v*1.6);
+      g.beginPath(); g.arc(b.x,b.y,b.r,0,7); g.fillStyle = '#fff'; g.fill(); g.strokeStyle = '#ffbcc4'; g.lineWidth = 2; g.stroke(); }
+    g.globalAlpha = 1;
+    if (bolhas.length) requestAnimationFrame(espumar); else anim = false;
+  }
+  function acabou(){
+    fim = true; cs.style.opacity = 0; bichos.forEach(b => b.classList.add('foi'));
+    $('et').textContent = 'Brilhou! Agora é a vez do seu sorriso'; $('ep').textContent = 'Escolha o serviço, o dia e o período. A mensagem sai pronta.'; $('auto').textContent = 'Escovar de novo';
+    const q = banho.getBoundingClientRect();
+    for (let k=0;k<6;k++) setTimeout(() => brilhar(q.left+q.width*(k+.5)/6,q.top+q.height*(.3+k%2*.2),9),k*110);
+  }
+  function recomecar(){ montar(); $('et').textContent = 'Pegue a escova e deixe tudo brilhando'; $('ep').textContent = 'Passe o mouse ou o dedo de um lado para o outro. Os bichinhos não gostam nada disso.'; $('auto').textContent = 'Escovar por mim'; banho.classList.add('parada'); }
+  const pos = e => { const q = banho.getBoundingClientRect(); return [e.clientX-q.left,e.clientY-q.top]; };
+  banho.addEventListener('pointerdown',e => { cancelAnimationFrame(robo); ult = null; esfregar(...pos(e)); });
+  banho.addEventListener('pointermove',e => { cancelAnimationFrame(robo); esfregar(...pos(e)); });
+  for (const ev of ['pointerleave','pointercancel','pointerup']) banho.addEventListener(ev,() => ult = null);
+  $('auto').onclick = () => {
+    if (fim) { recomecar(); return; }
+    if (calmo) { limpos = pontos.length; placar(); acabou(); return; }
+    cancelAnimationFrame(robo); ult = null;
+    const linhas = Math.ceil(H*.8/(R*1.5)), t0 = performance.now(), dur = 700*linhas;
+    const anda = t => { const p = Math.min(1,Math.max(0,(t-t0)/dur))*linhas, l = Math.min(linhas-1,Math.floor(p)), f = Math.min(1,p-l);
+      esfregar((l%2?1-f:f)*W,R*.6+l*R*1.5+f*R*.6); if (!fim && p<linhas) robo = requestAnimationFrame(anda); };
+    robo = requestAnimationFrame(anda);
+  };
+  let larguraAntes = 0;
+  const obsBanho = new ResizeObserver(() => { if (banho.clientWidth!==larguraAntes) { larguraAntes = banho.clientWidth; cancelAnimationFrame(robo); recomecar(); } });
+  obsBanho.observe(banho);
+}
+
+/* salvar, compartilhar, copiar */
+let tempo;
+function avisar(t){ const a = $('aviso'); a.textContent = t; a.hidden = false; clearTimeout(tempo); tempo = setTimeout(() => a.hidden = true,2600); }
+async function copiar(t,ok){ try { await navigator.clipboard.writeText(t); avisar(ok); } catch { avisar('Não foi possível copiar'); } }
+$('copiar').onclick = () => copiar(ENDERECO,'Endereço copiado');
+$('partilhar').onclick = async () => {
+  const web = location.protocol.startsWith('http');
+  const texto = `Dra. Janaína Nascimento, dentista\n(11) 98331-5414\n${ENDERECO}`;
+  if (navigator.share) { try { await navigator.share({title:document.title,text:texto,...(web&&{url:location.href})}); return; } catch (e) { if (e.name==='AbortError') return; } }
+  copiar(texto+(web?'\n'+location.href:''),'Contato copiado');
+};
+$('salvar').onclick = () => {
+  const v = ['BEGIN:VCARD','VERSION:3.0','N:Nascimento;Janaína;;Dra.;','FN:Dra. Janaína Nascimento','TITLE:Dentista','TEL;TYPE=CELL:+5511983315414','ADR;TYPE=WORK:;sala 02;Estr. de Itapecerica\\, 2413 - Vila Maracanã;São Paulo;SP;05835-005;Brasil','END:VCARD'].join('\r\n');
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([v],{type:'text/vcard'})); a.download = 'dra-janaina-nascimento.vcf'; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href),2000);
+};
+}
+</script>
 </body>
 </html>
